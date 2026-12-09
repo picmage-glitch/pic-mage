@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PicMage – Delete your account and data</title>
+<meta name="description" content="How to delete your PicMage account and the data linked to it.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f6f3ff;
+    --text: #1d1b26;
+    --muted: #5d5a6b;
+    --accent: #6a3df0;
+    --line: #e3dffa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14121c;
+      --surface: #1e1b2b;
+      --text: #ece9f7;
+      --muted: #a9a5bd;
+      --accent: #a58bff;
+      --line: #322d49;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Gujarati", sans-serif;
+    line-height: 1.65;
+  }
+  header { background: var(--accent); color: #fff; padding: 28px 20px; }
+  header div, main { max-width: 760px; margin: 0 auto; }
+  header h1 { margin: 0; font-size: 1.6rem; }
+  header p { margin: 4px 0 0; opacity: .9; }
+  main { padding: 24px 20px 56px; }
+  h2 { font-size: 1.3rem; margin: 36px 0 6px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h2:first-of-type { border-top: 0; margin-top: 8px; }
+  p, li { max-width: 68ch; }
+  ol, ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  a:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .button {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+  }
+  .note { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; max-width: 68ch; }
+  table { border-collapse: collapse; width: 100%; max-width: 680px; display: block; overflow-x: auto; }
+  th, td { text-align: left; padding: 10px 12px; border: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--surface); }
+  .lang-link { margin-bottom: 18px; display: inline-block; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Delete your PicMage account and data</h1>
+    <p>App: PicMage &nbsp;|&nbsp; Developer contact: picmage@pic-mage.com</p>
+  </div>
+</header>
+
+<main>
+  <a class="lang-link" href="#gujarati">ગુજરાતીમાં વાંચો</a>
+
+  <section lang="en">
+    <h2>Option 1: Delete inside the app (fastest)</h2>
+    <ol>
+      <li>Open the PicMage app and sign in.</li>
+      <li>Go to <strong>Settings</strong>.</li>
+      <li>Tap <strong>Delete account</strong>.</li>
+      <li>Enter your password and tap <strong>Delete</strong>.</li>
+    </ol>
+    <p>Your account and data are deleted immediately. You are signed out and the app returns to the login screen.</p>
+    <p class="note">If you have a withdrawal request that is still pending, wait until it is paid or rejected, then delete your account.</p>
+
+    <h2>Option 2: Request deletion by email</h2>
+    <p>Use this if you can no longer open the app, for example because you uninstalled it or forgot your password.</p>
+    <p>
+      <a class="button" href="mailto:picmage@pic-mage.com?subject=PicMage%20account%20deletion%20request&body=Please%20delete%20my%20PicMage%20account.%0A%0ARegistered%20mobile%20number%3A%20%0ARegistered%20email%3A%20">Email a deletion request</a>
+    </p>
+    <ol>
+      <li>Send the email from the email address registered on your PicMage account.</li>
+      <li>Write your registered mobile number in the email, so we can verify that the account is yours.</li>
+      <li>We confirm by reply and delete the account within 30 days of verifying your request.</li>
+    </ol>
+
+    <h2>What is deleted</h2>
+    <table>
+      <thead><tr><th>Data</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td>Sign-in details (mobile number, email, password)</td><td>Deleted</td></tr>
+        <tr><td>Profile (name, photo, account type, NGO details)</td><td>Deleted</td></tr>
+        <tr><td>Your posts (photos, videos, captions) and their files</td><td>Deleted</td></tr>
+        <tr><td>Your comments, likes and follows</td><td>Deleted</td></tr>
+        <tr><td>Chats and messages</td><td>Deleted, including the conversation for the other person</td></tr>
+        <tr><td>Notifications, blocked list, device records</td><td>Deleted</td></tr>
+        <tr><td>Earnings, ad reward records, bank and UPI details</td><td>Deleted</td></tr>
+      </tbody>
+    </table>
+
+    <h2>What may be kept, and for how long</h2>
+    <ul>
+      <li>A limited accounting record of completed withdrawals (amount, date and transaction reference), without your bank or UPI details, kept for legal and fraud-prevention reasons.</li>
+      <li>Short-term security logs used for rate limiting (such as IP address) are removed automatically within a few days.</li>
+      <li>Backups are overwritten in the normal course of time.</li>
+    </ul>
+
+    <h2>Delete only some data</h2>
+    <p>You do not have to delete your whole account. You can delete individual posts and comments inside the app. To remove other specific data, email us at <a href="mailto:picmage@pic-mage.com">picmage@pic-mage.com</a>.</p>
+
+    <p>Read our <a href="privacy.html">Privacy Policy</a>.</p>
+  </section>
+
+  <section id="gujarati" lang="gu">
+    <h2>તમારું PicMage ખાતું અને માહિતી delete કરો</h2>
+
+    <h2>વિકલ્પ 1: એપમાંથી જ delete કરો (સૌથી ઝડપી)</h2>
+    <ol>
+      <li>PicMage એપ ખોલો અને login કરો.</li>
+      <li><strong>Settings</strong> માં જાઓ.</li>
+      <li><strong>Delete account</strong> દબાવો.</li>
+      <li>Password લખી <strong>Delete</strong> દબાવો.</li>
+    </ol>
+    <p>તમારું ખાતું અને માહિતી તરત delete થાય છે. તમે logout થઈ જાઓ છો અને એપ login screen પર પાછી જાય છે.</p>
+    <p class="note">જો તમારી withdrawal request હજી pending હોય, તો તે paid કે reject થાય પછી ખાતું delete કરો.</p>
+
+    <h2>વિકલ્પ 2: ઇમેઇલ દ્વારા delete ની વિનંતી</h2>
+    <p>એપ ખોલી ન શકાતી હોય (uninstall કરી હોય કે password ભૂલી ગયા હો) ત્યારે આ રીત વાપરો.</p>
+    <p>
+      <a class="button" href="mailto:picmage@pic-mage.com?subject=PicMage%20account%20deletion%20request&body=Please%20delete%20my%20PicMage%20account.%0A%0ARegistered%20mobile%20number%3A%20%0ARegistered%20email%3A%20">Delete ની વિનંતી ઇમેઇલ કરો</a>
+    </p>
+    <ol>
+      <li>તમારા PicMage ખાતામાં નોંધાયેલા ઇમેઇલ સરનામાથી જ ઇમેઇલ મોકલો.</li>
+      <li>ખાતું તમારું જ છે તે ચકાસવા ઇમેઇલમાં નોંધાયેલો મોબાઇલ નંબર લખો.</li>
+      <li>અમે જવાબથી પુષ્ટિ કરીએ છીએ અને ચકાસણીના 30 દિવસમાં ખાતું delete કરીએ છીએ.</li>
+    </ol>
+
+    <h2>શું delete થાય છે</h2>
+    <ul>
+      <li>Login ની વિગતો (મોબાઇલ નંબર, ઇમેઇલ, password)</li>
+      <li>પ્રોફાઇલ (નામ, ફોટો, ખાતાનો પ્રકાર, NGO વિગતો)</li>
+      <li>તમારી પોસ્ટ્સ (ફોટા, વીડિયો, caption) અને તેમની ફાઇલો</li>
+      <li>તમારા comments, likes અને follows</li>
+      <li>Chats અને સંદેશાઓ (સામેની વ્યક્તિ માટે પણ તે વાતચીત દૂર થાય છે)</li>
+      <li>Notifications, block યાદી, ઉપકરણના રેકોર્ડ</li>
+      <li>કમાણી, જાહેરાત reward ના રેકોર્ડ, bank અને UPI વિગતો</li>
+    </ul>
+
+    <h2>શું અને કેટલો સમય રાખી શકાય</h2>
+    <ul>
+      <li>પૂર્ણ થયેલા withdrawals નો મર્યાદિત હિસાબી રેકોર્ડ (રકમ, તારીખ, વ્યવહાર સંદર્ભ), તમારી bank/UPI વિગતો વગર, કાયદા અને છેતરપિંડી રોકવા માટે.</li>
+      <li>Rate limit માટેના ટૂંકા ગાળાના સુરક્ષા લોગ (જેમ કે IP સરનામું) થોડા દિવસોમાં આપમેળે દૂર થાય છે.</li>
+      <li>Backups સામાન્ય ક્રમમાં સમય જતાં ભૂંસાઈ જાય છે.</li>
+    </ul>
+
+    <h2>ફક્ત થોડી માહિતી delete કરવી</h2>
+    <p>આખું ખાતું delete કરવું જરૂરી નથી. એપમાં તમે અલગ પોસ્ટ્સ અને comments delete કરી શકો છો. બીજી ચોક્કસ માહિતી દૂર કરવા <a href="mailto:picmage@pic-mage.com">picmage@pic-mage.com</a> પર ઇમેઇલ કરો.</p>
+
+    <p><a href="privacy.html">ગોપનીયતા નીતિ</a> વાંચો.</p>
+  </section>
+</main>
+</body>
+</html>
