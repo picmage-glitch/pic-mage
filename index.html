@@ -1,69 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="canonical" href="https://pic-mage.com/">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>PicMage – Share photos and videos, follow creators, chat</title>
-<meta name="description" content="PicMage is a social app to share photos and videos, follow creators, chat, and earn rewards.">
-<style>
-  :root { --bg:#ffffff; --surface:#f6f3ff; --text:#1d1b26; --muted:#5d5a6b; --accent:#6a3df0; --line:#e3dffa; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#14121c; --surface:#1e1b2b; --text:#ece9f7; --muted:#a9a5bd; --accent:#a58bff; --line:#322d49; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); line-height:1.65;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Gujarati", sans-serif; }
-  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
-  .hero { background: var(--accent); color:#fff; padding: 56px 0 48px; }
-  .hero h1 { margin:0 0 10px; font-size: clamp(2rem, 6vw, 3rem); letter-spacing:-.02em; }
-  .hero p { margin:0 0 24px; font-size:1.15rem; max-width: 46ch; opacity:.95; }
-  .button { display:inline-block; background:#fff; color:#4b24c9; text-decoration:none; font-weight:700; padding:13px 22px; border-radius:10px; }
-  .button:focus-visible, a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
-  .hero .button:focus-visible { outline-color:#fff; }
-  section { padding: 36px 0 8px; }
-  h2 { font-size:1.35rem; margin:0 0 14px; }
-  .grid { display:grid; gap:14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-  .card { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
-  .card h3 { margin:0 0 4px; font-size:1.05rem; }
-  .card p { margin:0; color:var(--muted); }
-  ul.links { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
-  ul.links a { display:block; padding:12px 16px; border:1px solid var(--line); border-radius:10px; color:var(--accent); text-decoration:none; font-weight:600; background:var(--surface); }
-  a { color: var(--accent); }
-  footer { margin-top:40px; padding:24px 0 48px; border-top:1px solid var(--line); color:var(--muted); font-size:.92rem; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PicMage – Share photos and videos</title>
+  <meta name="description" content="PicMage: share photos and videos, follow creators, chat with friends, and earn from genuine likes.">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f3ff;
+      --text: #1d1b26;
+      --muted: #5d5a6b;
+      --accent: #6a3df0;
+      --line: #e3dffa;
+      --hero: #6a3df0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14121c;
+        --surface: #1e1b2b;
+        --text: #ece9f7;
+        --muted: #a9a5bd;
+        --accent: #a58bff;
+        --line: #322d49;
+        --hero: #4b2bb8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Gujarati", sans-serif;
+      line-height: 1.6;
+    }
+    .hero { background: var(--hero); color: #fff; padding: 64px 20px 56px; }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .hero h1 { margin: 0 0 12px; font-size: 2.4rem; }
+    .hero p { margin: 0 0 24px; max-width: 34ch; font-size: 1.05rem; }
+    .play {
+      display: inline-block;
+      background: #fff;
+      color: #1d1b26;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .play:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+    main { padding: 32px 20px 24px; }
+    h2 { font-size: 1.3rem; margin: 32px 0 14px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .card h3 { margin: 0 0 4px; font-size: 1rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .links { display: grid; gap: 10px; }
+    .links a, .links div {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 12px 14px;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .links div { color: var(--text); }
+    .links div a { display: inline; border: 0; padding: 0; background: none; text-decoration: underline; }
+    footer { color: var(--muted); font-size: .9rem; padding: 0 20px 48px; }
+    footer .wrap { border-top: 1px solid var(--line); padding-top: 16px; }
+  </style>
 </head>
 <body>
+
 <header class="hero">
   <div class="wrap">
     <h1>PicMage</h1>
-    <p>Share photos and videos, follow creators, chat with friends, and earn rewards.</p>
-    <a class="button" href="https://play.google.com/store/apps/details?id=com.picmage.picmage" rel="noopener">Get it on Google Play</a>
+    <p>Share photos and videos, follow creators, chat with friends, and earn from genuine likes.</p>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.picmage.picmage">Get it on Google Play</a>
   </div>
 </header>
 
-<main class="wrap">
-  <section aria-labelledby="features">
-    <h2 id="features">What you can do</h2>
-    <div class="grid">
-      <div class="card"><h3>Share</h3><p>Post photos and videos with captions.</p></div>
-      <div class="card"><h3>Connect</h3><p>Follow creators, like, comment and chat.</p></div>
-      <div class="card"><h3>Earn</h3><p>Creators can earn rewards and withdraw them.</p></div>
-      <div class="card"><h3>Stay safe</h3><p>Report and block from inside the app. 18+ only.</p></div>
+<main>
+  <div class="wrap">
+    <h2>What you can do</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Share</h3>
+        <p>Post photos and videos with captions.</p>
+      </div>
+      <div class="card">
+        <h3>Connect</h3>
+        <p>Follow creators, like, comment and chat.</p>
+      </div>
+      <div class="card">
+        <h3>Earn</h3>
+        <p>Creators can earn from genuine likes on their posts, subject to program terms.</p>
+      </div>
+      <div class="card">
+        <h3>Stay safe</h3>
+        <p>Report and block from inside the app. 18+ only.</p>
+      </div>
     </div>
-  </section>
 
-  <section aria-labelledby="info">
-    <h2 id="info">Policies and help</h2>
-    <ul class="links">
-      <li><a href="privacy.html">Privacy Policy</a></li>
-      <li><a href="child-safety.html">Child Safety Standards</a></li>
-      <li><a href="delete-account.html">Delete your account and data</a></li>
-      <li><a href="mailto:picmage@pic-mage.com">Contact: picmage@pic-mage.com</a></li>
-    </ul>
-  </section>
-
-  <footer>© PicMage. For users aged 18 and above.</footer>
-</main>
-</body>
-</html>
+    <h2>Policies and help</h2>
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="child-safety.html">Child Safety Standards</a>
+      <a href="delete-account.html">Delete your account and data</a>
+      <div>Contact: <a href="mailto:picmage@pic-mage.com">picmage@pic-mage
